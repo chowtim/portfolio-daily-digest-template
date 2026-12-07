@@ -1,0 +1,27 @@
+# Local secrets and env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets/
+cookies/
+sessions/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Local scratch
+tmp/
+*.log
+
+# Holdings or price exports the owner may add locally
+holdings*.csv
+holdings*.json
+prices*.csv
+*.xlsx
